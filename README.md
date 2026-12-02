@@ -1,5 +1,7 @@
 # AI Foundations: Top 12
 
+Download the CC BY 4.0 papers: [AI_Foundations_Top12_Individual_Papers.zip](https://github.com/nudro/ai-foundation-papers/releases/latest/download/AI_Foundations_Top12_Individual_Papers.zip)
+
 Scripts that download twelve papers from 2024-2026 and build duplex-ready US Letter PDFs on your machine. This repository does not redistribute the papers. You fetch each PDF from its canonical source when you build.
 
 Requires Python 3.10 or newer.
