@@ -3,11 +3,13 @@ __pycache__/
 *.pyc
 .venv/
 
-# Downloaded papers and generated print PDFs stay local.
+# Downloaded papers and generated print files stay local.
 ai_foundations_top12_pdfs/
+ai_foundations_book_pdfs/
 print_ready_volumes/
 older/
 *.pdf
+*.zip
 
 # Secrets
 .env
