@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Downloaded papers and generated print PDFs stay local.
+ai_foundations_top12_pdfs/
+print_ready_volumes/
+older/
+*.pdf
+
+# Secrets
+.env
+.env.*
+!.env.example
